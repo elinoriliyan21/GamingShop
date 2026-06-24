@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <h1>Gaming Shop</h1>
+      <p>Симулиран магазин за предмети и скинове</p>
+    </div>
+
+    <div class="search-panel">
+      <label for="searchInput">Търси продукт</label>
+      <input id="searchInput" type="search" placeholder="Напиши име, рядкост или skin..." />
+    </div>
+
+    <div class="status-panels">
+      <div class="panel coins-panel">
+        <span>Налични монети:</span>
+        <strong id="coinsValue">0</strong>
+      </div>
+      <div class="panel inventory-panel">
+        <span>Инвентар:</span>
+        <div id="inventoryList" class="inventory-list">Празен</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="products-section">
+      <div class="section-header">
+        <h2>Продукти</h2>
+        <div id="saleBanner" class="sale-banner">Зареждане на случайни намаления...</div>
+      </div>
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+
+    <aside class="shop-panel">
+      <div class="shop-card shop-announcement-card">
+        <h3>Shop Notice</h3>
+        <p id="shopAnnouncement">Добре дошли! Разгледайте лимитирани предмети и специални оферти.</p>
+      </div>
+      <div class="shop-card cart-card">
+        <div class="cart-header">
+          <h3>Количка</h3>
+          <span id="cartItemCount">0 елемента</span>
+        </div>
+        <div id="cartList" class="cart-list">Празна количка</div>
+        <div class="cart-summary">
+          <span>Общо:</span>
+          <strong id="cartTotal">0</strong>
+        </div>
+        <button id="checkoutButton" class="checkout-button" disabled>Fake Check Out</button>
+        <button id="clearCartButton" class="clear-button">Изчисти количката</button>
+      </div>
+    </aside>
+  </main>
+
+  <template id="productCardTemplate">
+    <article class="product-card">
+      <div class="product-image">
+        <img src="" alt="" />
+        <span class="rarity-badge"></span>
+        <span class="tag limited-badge">Limited</span>
+        <span class="tag sale-badge">Sale</span>
+      </div>
+      <div class="product-info">
+        <h3 class="product-name"></h3>
+        <p class="product-description"></p>
+      </div>
+      <div class="product-footer">
+        <div class="price-block">
+          <span class="price"></span>
+          <span class="original-price"></span>
+        </div>
+        <button class="buy-button">BUY</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
